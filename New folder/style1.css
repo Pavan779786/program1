@@ -1,0 +1,10 @@
+body{
+
+    background-image: url("image.png");
+    flex: auto;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: 100%;
+
+
+}
